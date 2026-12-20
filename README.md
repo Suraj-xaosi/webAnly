@@ -3,7 +3,8 @@
 A privacy-friendly web analytics platform with real-time dashboards, built as a TypeScript monorepo.
 
 **Live demo:** <https://webanly-dashboard.vercel.app/>
-**Video demo:** <https://youtu.be/3s94YRIDrpw>
+**Video demo on X :** <https://x.com/SurajKu39387425/status/2120123262126707046>
+**Video demo on youtube :** <https://youtu.be/3s94YRIDrpw>
 
 ---
 
